@@ -70,14 +70,7 @@ img[src*="/author/jiaying-he/avatar_"] { border-radius: 0; }
 #publications .paper-authors { margin: .3rem 0; color: #49596e; }
 #publications .paper-authors strong { font-weight: 650; color: #1e293b; }
 #publications .paper-authors span { white-space: nowrap; }
-#publications .paper-authors sup {
-  position: static;
-  vertical-align: super;
-  margin-left: .1em;
-  font-size: .85em;
-  font-weight: 700;
-  line-height: 0;
-}
+#publications .paper-authors sup { margin-left: .08em; }
 #publications .paper-resources { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .9rem; font-size: .91rem; }
 #publications .paper-resources span { font-weight: 520; }
 #publications .paper-resources a { color: #1658a7; }
