@@ -1,0 +1,16 @@
+{{ $author := site.GetPage "/authors/admin" }}
+<div class="flex flex-col">
+  <h2 class="text-3xl font-bold">{{ .wcBlock.content.title }}</h2>
+  {{ range $author.Params.education }}
+    <div class="academic-entry">
+      <div><strong>{{ .institution }}</strong><small>{{ .area }}</small></div>
+      <time>{{ time.Format "Jan 2006" .date_start }} – {{ with .date_end }}{{ time.Format "Jan 2006" . }}{{ else }}Present{{ end }}</time>
+    </div>
+  {{ end }}
+  {{ range $author.Params.awards }}
+    <div class="academic-entry">
+      <div><strong>{{ .title }}</strong><small>{{ .awarder }}</small></div>
+      <time>{{ time.Format "Jan 2006" .date }}</time>
+    </div>
+  {{ end }}
+</div>

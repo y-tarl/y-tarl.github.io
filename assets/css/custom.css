@@ -8,7 +8,7 @@
   margin: 0 auto;
   padding: clamp(2rem, 5vw, 4.5rem) 0 3.5rem;
 }
-#home-profile { grid-row: 1 / span 3; }
+#home-profile { grid-row: 1 / span 4; }
 #home-profile .profile-photo { width: min(100%, 14rem); }
 #home-profile .profile-photo img.avatar { display: block; width: 100%; height: auto; }
 /* Preserve the edges of the full-length author thumbnails in article pages. */
@@ -83,3 +83,14 @@ img[src*="/author/jiaying-he/avatar_"] { border-radius: 0; }
   #publications .paper-resources { column-gap: .7rem; }
   #publications .paper-resources span { flex-basis: 100%; }
 }
+
+#education-honors .academic-entry {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .1rem 1rem;
+  width: 100%;
+}
+#education-honors .academic-entry small { display: block; font-size: .92rem; }
+#education-honors .academic-entry time { font-size: .88rem; white-space: nowrap; }

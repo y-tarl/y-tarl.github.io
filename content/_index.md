@@ -16,13 +16,11 @@ sections:
     content:
       title: About Me
       text: |-
-        In September 2026, I began my Ph.D. at [**Zhejiang University (ZJU)**](https://www.zju.edu.cn/english/) through a joint program with the [**Shanghai Innovation Institute (SII)**](https://www.sii.edu.cn/). I am co-advised by Prof. [Yongliang Shen](https://person.zju.edu.cn/shenyongliang) and Prof. [Xipeng Qiu](https://xpqiu.github.io/).
+        I am a Ph.D. student at [**Zhejiang University (ZJU)**](https://www.zju.edu.cn/english/) in a joint program with the [**Shanghai Innovation Institute (SII)**](https://www.sii.edu.cn/). I am co-advised by Prof. [Yongliang Shen](https://person.zju.edu.cn/shenyongliang) and Prof. [Xipeng Qiu](https://xpqiu.github.io/).
 
         I work on **LLM Post-Training** and **Agentic RL**, with a particular interest in training language models to solve long-horizon tasks through interaction with real-world environments.
 
         I am a member of the [Nex team](https://nex.sii.edu.cn/) at SII, where I work on coding agents and efficient inference.
-
-        I studied Computer Science and Technology at **Zhejiang University of Technology (ZJUT)** from September 2022 to June 2026. During my undergraduate studies, I received the **National Scholarship** in December 2024.
     design:
       spacing:
         padding: ['0', '0', '0', '0']
@@ -43,6 +41,13 @@ sections:
     id: publications
     content:
       title: Publications
+    design:
+      spacing:
+        padding: ['0', '0', '0', '0']
+  - block: education-honors
+    id: education-honors
+    content:
+      title: Education & Honors
     design:
       spacing:
         padding: ['0', '0', '0', '0']
