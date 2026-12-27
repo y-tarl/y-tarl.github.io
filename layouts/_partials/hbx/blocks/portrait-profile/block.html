@@ -1,0 +1,22 @@
+{{/* Use the full photo at its natural aspect ratio, avoiding the theme's square avatar crop. */}}
+{{ $author := site.GetPage (printf "/authors/%s" .wcBlock.content.username) }}
+<div id="profile" class="resume-biography flex flex-col items-center">
+  {{ with resources.Get "media/sharing.webp" }}
+    <div class="profile-photo">
+      <img class="avatar" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $author.Title }}">
+    </div>
+  {{ end }}
+  <h1 class="text-3xl font-bold mb-2 mt-6">{{ $author.Title }}</h1>
+  {{ with $author.Params.pronouns }}<div class="text-lg text-gray-600 dark:text-gray-400 -mt-1 mb-2">({{ . }})</div>{{ end }}
+  {{ with $author.Params.role }}<h3 class="font-semibold mb-1">{{ . }}</h3>{{ end }}
+  {{ range $author.Params.organizations }}
+    <div class="mb-2"><a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a></div>
+  {{ end }}
+  <ul class="network-icon">
+    {{ range $author.Params.profiles }}
+      <li><a href="{{ .url | safeURL }}" aria-label="{{ .label | default .icon }}"{{ if hasPrefix .url "https://" }} target="_blank" rel="noopener"{{ end }}>
+        {{ partial "functions/get_icon" (dict "name" .icon "attributes" "style=\"height: 1.5rem;\"") }}
+      </a></li>
+    {{ end }}
+  </ul>
+</div>

@@ -4,14 +4,11 @@ date: 2022-10-24
 type: landing
 
 sections:
-  - block: resume-biography
+  - block: portrait-profile
     id: home-profile
     content:
       username: admin
     design:
-      avatar:
-        size: medium
-        shape: circle
       spacing:
         padding: ['0', '0', '0', '0']
   - block: markdown
