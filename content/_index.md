@@ -10,7 +10,7 @@ sections:
       username: admin
     design:
       avatar:
-        size: small
+        size: medium
         shape: circle
       spacing:
         padding: ['0', '0', '0', '0']
@@ -40,12 +40,10 @@ sections:
     design:
       spacing:
         padding: ['0', '0', '0', '0']
-  - block: markdown
+  - block: publications
     id: publications
     content:
       title: Publications
-      text: |-
-        [Full Publication List →](/publication/)
     design:
       spacing:
         padding: ['0', '0', '0', '0']

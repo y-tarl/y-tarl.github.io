@@ -65,3 +65,24 @@
   #home-profile #profile .mb-2:not(.text-3xl) { margin: 0; font-size: .875rem; }
   #home-profile .network-icon { grid-column: 1 / -1; gap: 1.65rem; margin-top: 1.5rem; }
 }
+
+/* Compact citations leave the project above as the homepage feature. */
+#publications .home-paper { font-size: .96rem; line-height: 1.55; width: 100%; }
+#publications .home-paper + .home-paper { margin-top: .55rem; }
+#publications .home-paper h3 { font-size: 1.055rem; font-weight: 620; line-height: 1.44; text-wrap: pretty; }
+#publications .paper-authors { margin: .3rem 0; color: #49596e; }
+#publications .paper-authors strong { font-weight: 650; color: #1e293b; }
+#publications .paper-authors span { white-space: nowrap; }
+#publications .paper-authors sup { margin-left: .08em; }
+#publications .paper-resources { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .9rem; font-size: .91rem; }
+#publications .paper-resources span { font-weight: 520; }
+#publications .paper-resources a { color: #1658a7; }
+#publications .paper-note { color: #58677b; font-size: .875rem; }
+#publications .home-paper a:hover { text-decoration: underline; text-underline-offset: .18em; }
+.dark #publications .paper-authors, .dark #publications .paper-note { color: #cbd5e1; }
+.dark #publications .paper-authors strong { color: #f1f5f9; }
+.dark #publications .paper-resources a { color: #93c5fd; }
+@media (max-width: 540px) {
+  #publications .paper-resources { column-gap: .7rem; }
+  #publications .paper-resources span { flex-basis: 100%; }
+}

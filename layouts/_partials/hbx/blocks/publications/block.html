@@ -1,0 +1,39 @@
+{{/* The same page bundles supply the home section and the standalone archive. */}}
+{{ $papers := where site.RegularPages "Section" "publication" }}
+{{ $author := site.GetPage "/authors/admin" }}
+<div class="flex flex-col">
+  <h2 class="text-3xl font-bold">{{ .wcBlock.content.title }}</h2>
+  {{ range $papers.ByDate.Reverse }}
+    {{ $paper := . }}
+    <article class="home-paper">
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <p class="paper-authors">
+        {{- range $i, $name := .Params.authors -}}
+          {{- if $i }}, {{ end -}}
+          <span>{{- if eq $name "admin" -}}<strong>{{ $author.Title }}</strong>{{- else -}}{{ $name }}{{- end -}}
+          {{- with $paper.Params.author_notes -}}
+            {{- if and (lt $i (len .)) (eq (index . $i) "Co-first author") -}}
+              <sup title="Co-first author">*</sup>
+            {{- end -}}
+          {{- end -}}</span>
+        {{- end -}}
+      </p>
+      <p class="paper-resources">
+        {{ $venue := .Params.publication_short | default .Params.publication | default "" }}
+        {{ if eq ($venue | markdownify | plainify) "arXiv" }}{{ $venue = "*Preprint*" }}{{ end }}
+        <span>{{ $venue | markdownify }}{{ if not (findRE "[0-9]{4}" $venue) }} {{ .Date.Year }}{{ end }}</span>
+        {{ with .Resources.GetMatch "*.pdf" }}<a href="{{ .RelPermalink }}">PDF</a>{{ end }}
+        {{ range .Params.links }}
+          {{ if hasPrefix .url "https://doi.org/" }}
+            <a href="{{ .url }}">DOI</a>
+          {{ else if not (strings.Contains $venue .name) }}
+            <a href="{{ .url }}">{{ .name }}</a>
+          {{ end }}
+        {{ end }}
+      </p>
+    </article>
+  {{ end }}
+  {{ if where $papers "Params.author_notes" "intersect" (slice "Co-first author") }}
+    <p class="paper-note">* Equal contribution</p>
+  {{ end }}
+</div>
