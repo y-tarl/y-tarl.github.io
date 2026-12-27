@@ -23,12 +23,14 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Senior Undergraduate Student
+role: Ph.D. Student
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: Zhejiang University of Technology
-    url: https://www.zjut.edu.cn/
+  - name: Zhejiang University
+    url: https://www.zju.edu.cn/english/
+  - name: Shanghai Innovation Institute
+    url: https://www.sii.edu.cn/
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
@@ -44,36 +46,24 @@ profiles:
     url: https://orcid.org/0009-0001-4871-6345
 
 interests:
-  - Large Language Models
-  - Natural Language Processing
-  - Autonomous Agents
-  - Multimodal Learning
+  - LLM Post-Training
+  - Agentic RL
+  - Coding Agents
+  - Efficient Inference
 
 education:
-  - area: Direct PhD Student (Incoming)
+  - area: Ph.D. Student
     institution: Zhejiang University & Shanghai Innovation Institute
     date_start: 2026-09-01
-    date_end: 2031-06-30
+    date_end: ''
     summary: |
-      College of Computer Science and Technology (ZJU) & Shanghai Innovation Institute (SII)
-      
-      Research interests: Natural Language Processing, Large Language Models, Autonomous Agents, Multimodal Intelligence
-      
-      Advisors: [Prof. Yongliang Shen](https://person.zju.edu.cn/shenyongliang) & [Prof. Xipeng Qiu](https://xpqiu.github.io/)
-      
-      Research direction: Building intelligent systems for perception, reasoning, and action in complex open-world environments
+      Co-advised by [Yongliang Shen](https://person.zju.edu.cn/shenyongliang) and [Xipeng Qiu](https://xpqiu.github.io/).
   - area: Computer Science and Technology (Undergraduate)
     institution: Zhejiang University of Technology
     date_start: 2022-09-01
-    date_end: ''
+    date_end: 2026-06-30
     summary: |
-      Currently pursuing undergraduate studies in Computer Science (Expected graduation: June 2026)
-      
-      Supervisor: [Prof. Jianwei Zheng](https://zhengjianwei2.github.io/)
-      
-      Research experience in medical image processing, knowledge graphs, and vision-language models
-      
-      Collaborated with [Jiahe Chen](https://jiahechen2002.github.io/) (Senior researcher) on vision-language model hallucination mitigation
+      I worked with [Jianwei Zheng](https://zhengjianwei2.github.io/) on computer vision and knowledge graphs. I also collaborated with [Jiahe Chen](https://jiahechen2002.github.io/) on hallucination in vision-language models.
 
 # Awards.
 #   Add/remove as many awards below as you like.

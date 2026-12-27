@@ -1,0 +1,67 @@
+/* Home only. The author record still supplies the complete Experience page. */
+.page-body:has(> #home-profile) {
+  display: grid;
+  grid-template-columns: minmax(15rem, 1fr) minmax(0, 2.65fr);
+  align-content: start;
+  gap: 2rem clamp(2.5rem, 6vw, 5rem);
+  width: min(68rem, 91%);
+  margin: 0 auto;
+  padding: clamp(2rem, 5vw, 4.5rem) 0 3.5rem;
+}
+#home-profile { grid-row: 1 / span 3; }
+#home-profile .avatar-wrapper { margin-top: 0; }
+#home-profile #profile { text-align: center; }
+#home-profile #profile h3 { color: #1958af; font-size: 1.125rem; margin-bottom: .65rem; }
+.dark #home-profile #profile h3 { color: #93c5fd; }
+#home-profile .network-icon { margin-top: .75rem; gap: 1.25rem; }
+#home-profile .network-icon li { margin: 0; }
+#home-profile ~ section { scroll-margin-top: 6rem; }
+#home-profile ~ section > .flex {
+  align-items: start;
+  max-width: none;
+  gap: .85rem;
+  padding: 0;
+}
+#home-profile ~ section .text-3xl { margin: 0; font-size: 1.65rem; letter-spacing: -.025em; }
+#home-profile ~ section .prose { font-size: 1.08rem; line-height: 1.68; max-width: none; }
+#home-profile ~ section .prose p { margin: 0 0 .85rem; }
+#home-profile ~ section .prose :last-child { margin-bottom: 0; }
+#home-profile ~ section .prose h3 { font-size: 1.22rem; margin: 0 0 .45rem; }
+#home-profile ~ section .prose a, #home-profile ~ section .prose a strong {
+  color: #1658a7;
+  text-decoration: none;
+}
+.dark #home-profile ~ section .prose a, .dark #home-profile ~ section .prose a strong { color: #93c5fd; }
+#home-profile ~ section .prose a:hover { text-decoration: underline; text-underline-offset: .18em; }
+#home-profile ~ section + section { border-top: 1px solid rgb(135 157 178 / 28%); }
+#home-profile ~ section + section > .flex { padding-top: 1.6rem; }
+@media (max-width: 800px) {
+  .page-body:has(> #home-profile) { grid-template-columns: 1fr; gap: 1.5rem; width: min(38rem, 89%); }
+  #home-profile { grid-row: auto; }
+  #home-profile #profile .avatar-wrapper, #home-profile #profile img.avatar { width: 120px !important; height: 120px !important; }
+  #home-profile ~ section .text-3xl { font-size: 1.42rem; }
+  #home-profile ~ section .prose { font-size: 1rem; }
+}
+#home-profile ~ section .prose p { text-wrap: pretty; }
+#home-profile ~ section .prose h3 a { font-weight: 650; }
+#home-profile ~ section .prose h3 { font-weight: 450; }
+@media (max-width: 540px) {
+  #home-profile #profile {
+    display: grid;
+    grid-template-columns: 28% 1fr;
+    column-gap: 1rem;
+    text-align: left;
+  }
+  #home-profile #profile .avatar-wrapper {
+    grid-row: 1 / span 5;
+    width: 100% !important;
+    height: auto !important;
+  }
+  #home-profile #profile img.avatar { width: 100% !important; height: auto !important; }
+  #home-profile #profile .avatar-emoji { font-size: .9rem; width: 1.6rem; height: 1.6rem; }
+  #home-profile #profile .text-3xl { margin: 0; font-size: 1.6rem; }
+  #home-profile #profile .text-lg { font-size: .9rem; margin: 0 0 .3rem; }
+  #home-profile #profile h3 { font-size: 1rem; margin: 0; }
+  #home-profile #profile .mb-2:not(.text-3xl) { margin: 0; font-size: .875rem; }
+  #home-profile .network-icon { grid-column: 1 / -1; gap: 1.65rem; margin-top: 1.5rem; }
+}
